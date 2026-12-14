@@ -4,4 +4,5 @@ frontend/.env.local
 backend/target/
 backend/data/
 backend/.env
+.netlify/
 *.log
